@@ -1,0 +1,19 @@
+{
+  "total_sequences": 89010,
+  "sequence_length": 31,
+  "label_distribution": {
+    "S-glutathionylation": 4739,
+    "S-nitrosylation": 11070,
+    "S-palmitoylation": 3309
+  },
+  "modification_counts": {
+    "0": 73211,
+    "1": 13092,
+    "2": 2095,
+    "3": 612
+  },
+  "no_modification_ratio": 0.8225030895405011,
+  "with_modification_ratio": 0.17749691045949892,
+  "avg_cysteines_per_seq": 2.057218290079766,
+  "sequences_with_cysteine": 89010
+}
