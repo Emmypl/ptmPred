@@ -1,0 +1,8 @@
+{
+  "input": "data/train.csv",
+  "input_sha256": "ac56ffc731eca93157f0aee178006b180d2758b4706f1eb66c0c2c3fa28b35c2",
+  "seed": 42,
+  "test_fraction_of_proteins": 0.2,
+  "validation_fraction_of_proteins": 0.1,
+  "method": "two-stage GroupShuffleSplit; sorted unique IDs"
+}

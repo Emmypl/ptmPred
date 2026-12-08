@@ -9,7 +9,7 @@ output/**/transformer_cache/
 *.pth
 
 # 3. Intermediate and generated large CSV datasets
-data_engineered/
+# data_engineered/
 output/
 
 # 4. Windows NTFS metadata streams
