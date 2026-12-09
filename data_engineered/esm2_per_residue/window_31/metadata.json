@@ -1,0 +1,42 @@
+{
+  "input_file": "/home/emmy/ptmPred/data/train.csv",
+  "input_sha256": "ac56ffc731eca93157f0aee178006b180d2758b4706f1eb66c0c2c3fa28b35c2",
+  "split_manifest": "/home/emmy/ptmPred/data_engineered/protein_split_seed42/manifest.json",
+  "split_manifest_sha256": "732963c0ce1fb4eec568362f74512af12c326effb7ec9967ad410b7c8a464e77",
+  "assignments_file": "/home/emmy/ptmPred/data_engineered/protein_split_seed42/protein_assignments.csv",
+  "assignments_sha256": "6da343ed3d4dfab2ee141e73aa2d0c0408863da61e9e15f4d103e2f10660ac9c",
+  "rows": 89010,
+  "window_sizes": [
+    15,
+    31
+  ],
+  "methods": [
+    "esm2"
+  ],
+  "labels": [
+    "S-glutathionylation",
+    "S-nitrosylation",
+    "S-palmitoylation"
+  ],
+  "unknown_policy": "B, Z, X map to unknown; X may represent padding or an unknown residue",
+  "zscale_source": "Sandberg et al. 1998, doi:10.1021/jm9700575",
+  "esm2": {
+    "name": "esm2_t6_8M_UR50D",
+    "fair_esm_version": "1.0.2",
+    "torch_version": "2.15.0",
+    "layer": 6,
+    "pooling": "mean over all window residues; excludes BOS/EOS",
+    "per_residue_file": "esm2_per_residue.npy",
+    "per_residue_axes": [
+      "site",
+      "window_position",
+      "embedding_dimension"
+    ],
+    "pooled_file": "esm2.npy",
+    "device": "cpu"
+  },
+  "numpy_version": "2.5.3",
+  "pandas_version": "3.0.6",
+  "batch_size": 128,
+  "window_size": 31
+}
